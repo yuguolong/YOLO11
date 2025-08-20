@@ -1,0 +1,68 @@
+{
+  "version": "3.1.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "yaxian",
+      "score": null,
+      "points": [
+        [
+          210.0,
+          767.0
+        ],
+        [
+          1037.0,
+          767.0
+        ],
+        [
+          1037.0,
+          1345.0
+        ],
+        [
+          210.0,
+          1345.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "shoubing",
+      "score": null,
+      "points": [
+        [
+          475.0,
+          703.0
+        ],
+        [
+          653.0,
+          703.0
+        ],
+        [
+          653.0,
+          1151.0
+        ],
+        [
+          475.0,
+          1151.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "微信图片_2025-08-12_204336_752.jpg",
+  "imageData": null,
+  "imageHeight": 1707,
+  "imageWidth": 1280
+}

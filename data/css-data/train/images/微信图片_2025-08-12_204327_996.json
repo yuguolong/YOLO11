@@ -1,0 +1,39 @@
+{
+  "version": "3.1.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "shoubing",
+      "score": null,
+      "points": [
+        [
+          279.0,
+          664.0
+        ],
+        [
+          1017.0,
+          664.0
+        ],
+        [
+          1017.0,
+          1050.0
+        ],
+        [
+          279.0,
+          1050.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "微信图片_2025-08-12_204327_996.jpg",
+  "imageData": null,
+  "imageHeight": 1707,
+  "imageWidth": 1280
+}

@@ -1,0 +1,39 @@
+{
+  "version": "3.1.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "upan",
+      "score": null,
+      "points": [
+        [
+          480.0,
+          404.0
+        ],
+        [
+          793.0,
+          404.0
+        ],
+        [
+          793.0,
+          1235.0
+        ],
+        [
+          480.0,
+          1235.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "微信图片_2025-08-12_204324_870.jpg",
+  "imageData": null,
+  "imageHeight": 1707,
+  "imageWidth": 1280
+}

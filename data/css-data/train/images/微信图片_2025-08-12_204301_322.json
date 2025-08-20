@@ -1,0 +1,97 @@
+{
+  "version": "3.1.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "yaxian",
+      "score": null,
+      "points": [
+        [
+          569.0,
+          324.0
+        ],
+        [
+          1235.0,
+          324.0
+        ],
+        [
+          1235.0,
+          1131.0
+        ],
+        [
+          569.0,
+          1131.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "shoubing",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          561.0
+        ],
+        [
+          442.0,
+          561.0
+        ],
+        [
+          442.0,
+          854.0
+        ],
+        [
+          0.0,
+          854.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "upan",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          597.0
+        ],
+        [
+          397.0,
+          597.0
+        ],
+        [
+          397.0,
+          1066.0
+        ],
+        [
+          0.0,
+          1066.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "微信图片_2025-08-12_204301_322.jpg",
+  "imageData": null,
+  "imageHeight": 1707,
+  "imageWidth": 1280
+}

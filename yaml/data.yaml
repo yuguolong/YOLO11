@@ -1,0 +1,11 @@
+train: E:\workspace\ultralytic\mydata\data\css-data\train\  # 训练集路径
+
+val: E:\workspace\ultralytic\mydata\data\css-data\valid\  # 验证集路径
+
+
+nc: 3  # 类别数量，根据实际数据集修改
+
+names:  # 类别名称
+  - upan
+  - yaxian
+  - shoubing
